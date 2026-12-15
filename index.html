@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#7359e8">
+    <title>Kids Languages</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🌈 Kids Languages</div>
+    <p>Apprendre en s'amusant !</p>
+    <h1>Salut petit champion ! 🦊</h1>
+    <p>Let's learn English & Arabic!</p>
+    <p>هيا نتعلم الإنجليزية والعربية!</p>
+</header>
+
+<main class="container">
+
+    <section class="stats">
+        <div>⭐ Points<strong id="points">0</strong></div>
+        <div>📚 Mots<strong id="learned">0</strong></div>
+        <div>🏆 Niveau<strong id="level">1</strong></div>
+    </section>
+
+    <h2>🌍 Choisis ta langue</h2>
+
+    <section class="languages">
+        <button id="enBtn" onclick="setLanguage('en')">
+            🇬🇧 English
+        </button>
+
+        <button id="arBtn" onclick="setLanguage('ar')">
+            🇸🇦 العربية
+        </button>
+    </section>
+
+    <h2>🎨 Choisis une leçon</h2>
+
+    <section id="categories" class="categories"></section>
+
+    <section class="lesson">
+        <h2 id="lessonTitle">🐶 Les animaux</h2>
+
+        <div id="picture" class="picture">🐱</div>
+
+        <h2 id="targetWord">Cat</h2>
+
+        <p id="translit"></p>
+        <p id="translation">Chat</p>
+
+        <button onclick="speak()">🔊 Écouter</button>
+
+        <button onclick="markLearned()">⭐ Je connais !</button>
+
+        <div class="navigation">
+            <button onclick="previous()">⬅ Précédent</button>
+            <button onclick="next()">Suivant ➡</button>
+        </div>
+    </section>
+
+    <section class="quiz">
+        <h2>🧠 Mon Quiz</h2>
+
+        <div id="quizEmoji">🐶</div>
+
+        <p id="question">Comment dit-on chien en anglais ?</p>
+
+        <div id="answers" class="answers"></div>
+
+        <p id="feedback"></p>
+
+        <button onclick="newQuiz()">🎲 Nouvelle question</button>
+    </section>
+
+    <section class="reward">
+        <h2>🎁 Mes récompenses</h2>
+        <p id="rewardText">Gagne 50 points pour progresser !</p>
+        <div class="progress">
+            <div id="rewardProgress"></div>
+        </div>
+        <p id="rewardPoints">0 / 50 ⭐</p>
+    </section>
+
+</main>
+
+<footer>
+    ❤️ Kids Languages - تعلم والعب
+</footer>
+
+<script src="script.js" defer></script>
+
+</body>
+</html>
